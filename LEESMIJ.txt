@@ -1,11 +1,1 @@
-KEVINS PLANNER 2.0 - Microsoft alleen-lezen
-
-1. Maak eerst een back-up van je bestaande planner via Back-up downloaden.
-2. Upload de bestanden index.html, microsoft.js, sw.js, manifest.webmanifest, icon-192.png, icon-512.png en LEESMIJ.txt naar je bestaande GitHub repository kmuys/kevins-planner, in de hoofdmap. Vervang bestaande bestanden. Upload NOOIT persoonlijke back-ups.
-3. Wacht tot GitHub Pages opnieuw is gepubliceerd en open https://kmuys.github.io/kevins-planner/ . Herlaad eventueel met Ctrl+F5.
-4. Meld je aan met je persoonlijke Microsoft-account en keur alleen de gevraagde leesmachtigingen goed.
-5. Gebruik de knop Gegevens vernieuwen om Outlook en To Do opnieuw op te halen.
-6. Gebruik Back-up terugzetten indien je lokale taken niet meer zichtbaar zijn.
-
-BELANGRIJK: Microsoft-gegevens zijn ALLEEN-LEZEN. Lokale taken blijven lokaal. Synchronisatie in beide richtingen is nog niet ingebouwd. De MSAL-aanmeldbibliotheek wordt online geladen; zonder internet blijft de lokale planner werken.
-Deze versie is voorbereid op het account en de appregistratie die eerder in Entra zijn ingesteld.
+KEVINS PLANNER 2.1 - Microsoft To Do beheren\n\nBELANGRIJK: Maak eerst een back-up in je bestaande app.\n\n1. In Microsoft Entra > App-registraties > Kevins Planner > API-machtigingen: voeg Microsoft Graph > Gedelegeerd > Tasks.ReadWrite toe. Laat Calendars.Read en User.Read staan. Tasks.Read mag blijven.\n2. Download dit ZIP en pak uit. Upload de 7 bestanden uit de map naar je bestaande publieke GitHub repository kmuys/kevins-planner, hoofdmap. Vervang de bestaande bestanden. Upload nooit persoonlijke JSON-back-ups.\n3. Wacht tot GitHub Pages opnieuw gepubliceerd is. Open https://kmuys.github.io/kevins-planner/ en vernieuw indien nodig.\n4. Meld aan met je persoonlijke Microsoft-account en controleer de toestemming voor To Do-taken lezen en wijzigen.\n5. Test eerst met een onbelangrijke taak: toevoegen, wijzigen, afvinken.\n\nOutlook blijft alleen-lezen. Lokale taken en afspraken blijven apart opgeslagen. To Do wijzigingen zijn echt en kunnen ook op andere apparaten worden gezien.\nDe app is niet live getest met je Microsoft-account.\n
