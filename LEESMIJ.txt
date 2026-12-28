@@ -1,0 +1,31 @@
+KEVINS PLANNER - installeerbare webapp (PWA)
+
+BELANGRIJK
+Een HTML-bestand dubbelklikken is niet voldoende om een PWA te installeren.
+De bestanden moeten samen via HTTPS (of voor een lokale test via localhost) aangeboden worden.
+Dit pakket is voorbereid voor installatie, maar nog niet online gepubliceerd.
+
+SNEL TESTEN OP WINDOWS (lokaal)
+1. Pak het ZIP-bestand uit in een map.
+2. Start in die map een lokale webserver, bijvoorbeeld met Python: python -m http.server 8000
+3. Open in Microsoft Edge: http://localhost:8000
+4. Kies in Edge via het menu Apps > Deze site installeren als app (indien beschikbaar).
+5. Stop de server niet als je de app wilt blijven openen; voor dagelijks gebruik is HTTPS-hosting praktischer.
+
+INSTALLATIE OP LAPTOP EN TABLET
+Publiceer de statische bestanden samen op een HTTPS-website onder dezelfde map.
+Open de site in Edge op Windows en gebruik de app-installatieoptie.
+Open dezelfde site op Android in Chrome of Edge en gebruik Installeren/Toevoegen aan startscherm indien aangeboden.
+Het uiterlijk past zich aan smallere schermen aan.
+
+LET OP OVER GEGEVENS
+- Taken en afspraken blijven lokaal in de browser/op het apparaat.
+- Geen automatische synchronisatie tussen laptop en tablet, Outlook of To Do.
+- Dezelfde planner-URL op een ander apparaat toont NIET automatisch dezelfde gegevens.
+- Maak eerst een JSON-back-up vanuit de bestaande HTML-app en importeer die in de nieuwe app.
+- Een ander webadres (ook localhost tegenover een HTTPS-site) heeft aparte browseropslag.
+- Publiceer nooit je persoonlijke back-upbestand.
+- Statische hosting zoals GitHub Pages maakt de appcode doorgaans publiek toegankelijk; de persoonlijke lokale opslag wordt niet automatisch gepubliceerd.
+- Wis geen browsergegevens zonder back-up.
+
+Voor een echte Microsoft-koppeling is later een aparte veilige accountaanmelding en appregistratie nodig.
