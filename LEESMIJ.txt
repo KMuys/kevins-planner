@@ -1,1 +1,1 @@
-KMuys Planner 2.5.1: correctie tijdzone bij Outlook-conflictcontrole. Bij geen conflict toont de app het aantal gevonden agenda-items en vraagt bevestiging. Test eerst met twee overlappende onbelangrijke afspraken. Bij fout niets opslaan.
+KMuys Planner 2.5.2 - Outlook en lokale afspraken tellen beide mee. Alleen afspraken, niet taken. Lokale afspraken hebben momenteel alleen een starttijd: conflictcontrole rekent daarom voorlopig met 60 minuten duur. Controleer belangrijke afspraken handmatig. Maak een JSON-back-up voordat je uploadt. Pictogrammen in GitHub behouden.
