@@ -1,3 +1,10 @@
-KMuys Planner 3.0 - testversie
-Upload index.html, app.js, sw.js, manifest.webmanifest en behoud de twee iconen op GitHub. Verwijder de oude microsoft.js en calendar.js om verwarring te vermijden.
-Geen lokale taken of afspraken; alleen Outlook en Microsoft To Do. Test eerst met testgegevens.
+KMuys Planner 3.0 - definitieve releasekandidaat
+
+De datum van vrije tijdstippen wordt volledig uitgeschreven. De overige functies zijn niet gewijzigd.
+
+1. Bewaar de werkende versie 3.0 als ZIP.
+2. Upload index.html, app.js, sw.js en manifest.webmanifest naar GitHub Pages.
+3. Behoud icon-192.png en icon-512.png in de repository.
+4. Vernieuw de app. Test de nieuwe datumweergave met twee onbelangrijke afspraken.
+
+Deze ZIP bevat geen pictogrammen. Geen lokale taken of afspraken.
