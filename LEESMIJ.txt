@@ -1,1 +1,3 @@
-KMuys Planner 2.5.2 - Outlook en lokale afspraken tellen beide mee. Alleen afspraken, niet taken. Lokale afspraken hebben momenteel alleen een starttijd: conflictcontrole rekent daarom voorlopig met 60 minuten duur. Controleer belangrijke afspraken handmatig. Maak een JSON-back-up voordat je uploadt. Pictogrammen in GitHub behouden.
+KMuys Planner 3.0 - testversie
+Upload index.html, app.js, sw.js, manifest.webmanifest en behoud de twee iconen op GitHub. Verwijder de oude microsoft.js en calendar.js om verwarring te vermijden.
+Geen lokale taken of afspraken; alleen Outlook en Microsoft To Do. Test eerst met testgegevens.
