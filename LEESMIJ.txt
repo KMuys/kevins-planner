@@ -1,10 +1,11 @@
-KMuys Planner 3.0 - definitieve releasekandidaat
+KMuys Planner 3.1 - testrelease
 
-De datum van vrije tijdstippen wordt volledig uitgeschreven. De overige functies zijn niet gewijzigd.
+1. Bewaar eerst je huidige werkende GitHub-versie 3.0 als reservekopie.
+2. Voeg in Microsoft Entra bij API-machtigingen Microsoft Graph gedelegeerd Notes.ReadWrite toe.
+3. Upload index.html, app.js, onenote.js, sw.js, manifest.webmanifest en LEESMIJ.txt.
+4. Behoud de bestaande icon-192.png en icon-512.png in GitHub.
+5. Vernieuw de app en meld je aan. Open Notities en geef zo nodig OneNote-toestemming.
+6. Test met een onbelangrijke notitie; controleer in OneNote.
 
-1. Bewaar de werkende versie 3.0 als ZIP.
-2. Upload index.html, app.js, sw.js en manifest.webmanifest naar GitHub Pages.
-3. Behoud icon-192.png en icon-512.png in de repository.
-4. Vernieuw de app. Test de nieuwe datumweergave met twee onbelangrijke afspraken.
-
-Deze ZIP bevat geen pictogrammen. Geen lokale taken of afspraken.
+Bestaande Outlook- en To Do-functies zijn uit v3.0 behouden, maar de nieuwe versie moet live getest worden.
+OneNote-notities worden niet lokaal opgeslagen. Bestaande pagina's open je voor verdere bewerking in OneNote.

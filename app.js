@@ -34,3 +34,19 @@ $('prev').onclick=()=>{weekOffset--;refresh()};$('next').onclick=()=>{weekOffset
 $('calMode').onchange=e=>{calMode=e.target.value;renderCalendar()};$('calPrev').onclick=()=>{calDate=calMode==='month'?new Date(calDate.getFullYear(),calDate.getMonth()-1,15):add(calDate,calMode==='week'?-7:-1);renderCalendar()};$('calNext').onclick=()=>{calDate=calMode==='month'?new Date(calDate.getFullYear(),calDate.getMonth()+1,15):add(calDate,calMode==='week'?7:1);renderCalendar()};$('calToday').onclick=()=>{calDate=new Date();renderCalendar()};$('evDate').value=today;
 $('signin').onclick=async()=>{try{let r=await pca.loginPopup({scopes,prompt:'select_account'});account=r.account;$('signin').disabled=true;$('signout').disabled=false;await refresh()}catch(e){status('Aanmelden mislukt: '+e.message)}};$('refresh').onclick=refresh;$('signout').onclick=async()=>{try{await pca.logoutPopup({account,postLogoutRedirectUri:location.origin+location.pathname})}catch{}account=null;events=[];tasks=[];lists=[];$('signin').disabled=false;$('signout').disabled=true;$('refresh').disabled=true;render();status('Afgemeld')};
 (async()=>{try{pca=new PublicClientApplication({auth:{clientId,authority:'https://login.microsoftonline.com/consumers',redirectUri:'https://kmuys.github.io/kevins-planner/'},cache:{cacheLocation:'sessionStorage'}});await pca.initialize();await pca.handleRedirectPromise();account=pca.getAllAccounts()[0]||null;if(account){$('signin').disabled=true;$('signout').disabled=false;await refresh()}else status('Klaar om aan te melden met Microsoft');setInterval(()=>{if(account&&document.visibilityState==='visible')refresh()},300000);render()}catch(e){status('Microsoft-aanmelding niet beschikbaar: '+e.message)}})();
+
+// OneNote is requested separately, so the working Outlook/To Do permissions remain unchanged.
+window.kpOneNoteReady=()=>Boolean(account);
+window.kpOneNoteRequest=async(path,method='GET',html)=>{
+ if(!account)throw Error('Meld je eerst aan met Microsoft');
+ const noteScopes=['Notes.ReadWrite'];
+ let access;
+ try{access=(await pca.acquireTokenSilent({account,scopes:noteScopes})).accessToken}
+ catch(e){access=(await pca.acquireTokenPopup({account,scopes:noteScopes})).accessToken}
+ const response=await fetch('https://graph.microsoft.com/v1.0'+path,{
+   method,headers:{Authorization:'Bearer '+access,...(html!==undefined?{'Content-Type':'text/html; charset=utf-8'}:{})},
+   ...(html!==undefined?{body:html}:{})
+ });
+ if(!response.ok)throw Error('OneNote '+response.status+': '+(await response.text()).slice(0,170));
+ return response.status===204?null:response.json();
+};
