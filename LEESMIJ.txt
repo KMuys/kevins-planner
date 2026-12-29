@@ -1,5 +1,2 @@
-Kevins Planner 2.2
-
-Maak eerst een JSON-back-up. Upload alle zeven bestanden naar de hoofdmap van GitHub repository kmuys/kevins-planner en vervang de oude. Zorg dat Microsoft Graph gedelegeerde machtigingen User.Read, Tasks.ReadWrite en Calendars.ReadWrite ingesteld zijn. Meld je opnieuw aan en test met een onbelangrijke afspraak.
-
-Outlook-afspraken worden echt gewijzigd. Terugkerende afspraken en hele-dagafspraken bewerk je voorlopig rechtstreeks in Outlook. Automatisch vernieuwen gebeurt bij weekwissel; gebruik de knop Gegevens vernieuwen voor andere wijzigingen.
+KMuys Planner 2.4
+Nieuw: apart tabblad Agenda met dag, week en maand. Maak eerst een JSON-back-up. Upload alle bestanden naar GitHub en vervang de oude. Microsoft-aanmelding vereist. Conflictcontrole en vrije tijdstippen volgen pas in 2.5.
